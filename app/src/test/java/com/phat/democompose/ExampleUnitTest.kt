@@ -85,4 +85,19 @@ class ExampleUnitTest {
         assertArrayEquals(intArrayOf(4, 9, 9, 49, 121), solver.solution(intArrayOf(-7, -3, 2, 3, 11)))
         assertArrayEquals(intArrayOf(1, 4, 9), solver.solution(intArrayOf(1, 2, 3)))
     }
+
+    @Test
+    fun testBackspaceStringCompare() {
+        val solver = BackspaceStringCompare()
+        // assertEquals(true, solver.solution("ab#c", "ad#c"))
+        // assertEquals(true, solver.solution("ab##", "c#d#"))
+        // assertEquals(false, solver.solution("a#c", "b"))
+    }
+
+    @Test
+    fun testMaximumAverageSubarrayI() {
+        val solver = MaximumAverageSubarrayI()
+         assertEquals(12.75, solver.solution(intArrayOf(1, 12, -5, -6, 50, 3), 4), 0.00001)
+         assertEquals(5.0, solver.solution(intArrayOf(5), 1), 0.00001)
+    }
 }
