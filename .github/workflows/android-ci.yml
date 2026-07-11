@@ -26,10 +26,10 @@ jobs:
           # Use branch chosen from manual run input when provided, otherwise use the event ref
           ref: ${{ github.event.inputs.run-branch || github.ref }}
 
-      - name: Set up Java 11
+      - name: Set up Java 17
         uses: actions/setup-java@v4
         with:
-          java-version: '11'
+          java-version: '17'
           distribution: 'temurin'
           cache: gradle
 
